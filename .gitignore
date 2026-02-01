@@ -1,0 +1,20 @@
+# Recursive exclusions
+**/node_modules/
+**/target/
+**/dist/
+**/build/
+**/coverage/
+
+# IDEs
+**/.idea/
+**/.vscode/
+*.swp
+*.iml
+
+# OS
+**/.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Large Data (optional, based on user request)
+# recipes.json (Uncomment if you want to ignore this 13MB file)
